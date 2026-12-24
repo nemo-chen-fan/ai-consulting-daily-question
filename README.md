@@ -17,6 +17,8 @@ ai-consulting-daily-question/
 ├── README.md               # 总览索引表
 ├── zpd_learning_log.md     # 防重与难度校准日志
 ├── daily/                  # 每日推送完整 Markdown 归档（含 YAML Frontmatter）
+├── docs/                   # 跨工具复刻方法论与说明文档
+│   └── codex-replication-methodology.md
 └── concepts/               # （可选）后续按需沉淀的常青概念卡片
 ```
 
