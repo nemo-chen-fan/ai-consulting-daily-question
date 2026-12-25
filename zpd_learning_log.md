@@ -44,3 +44,20 @@
   - https://en.wikipedia.org/wiki/Cognitive_load
   - https://technspire.com/en/blog/anthropic-prompt-caching-pricing-mechanics
 - **用户作答/反馈**：待作答
+
+---
+
+## Day 3 — 2026-12-25
+- **主题**：RAG 评估与「引用忠实度」——为什么「答案看起来很对」不等于能上线交付？
+- **难度等级**：L2（进阶概念与原理建构）
+- **核心概念**：
+  - 检索与生成解耦评估（RAGAS）：Faithfulness（原子断言拆解）、Answer Relevance、Context Precision
+  - LLM-as-a-Judge 的三大系统偏差：位置偏差（Position Bias）、冗长偏差（Verbosity Bias）、自我强化偏差（Self-Enhancement Bias）
+  - 位置对调双跑（A,B / B,A）与人工抽样校准
+  - Anthropic Contextual Retrieval 检索失败率基线（5.7% → 3.7% → 2.9% → 1.9%）
+- **参考来源**：
+  - https://arxiv.org/abs/2309.15217
+  - https://arxiv.org/abs/2306.05685
+  - https://www.anthropic.com/news/contextual-retrieval
+  - https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+- **用户作答/反馈**：待作答

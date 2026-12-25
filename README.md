@@ -9,6 +9,7 @@
 | :---: | :---: | :--- | :---: | :--- | :---: | :--- |
 | 1 | 2026-12-22 | 复合误差、串联崩溃与「可控自治」：Workflow vs. Agent | L2 | AI咨询, Agent架构, 可靠性工程, Eval | 待作答 | [2026-12-22-compounding-errors-and-workflows.md](daily/2026-12-22-compounding-errors-and-workflows.md) |
 | 2 | 2026-12-23 | 上下文工程与「长上下文」幻觉：RAG 与 Prompt Caching 经济学 | L2 | AI咨询, 上下文工程, RAG, 单位经济学 | 待作答 | [2026-12-23-context-engineering-and-rot.md](daily/2026-12-23-context-engineering-and-rot.md) |
+| 3 | 2026-12-25 | RAG 评估与「引用忠实度」：RAGAS 与 LLM-as-a-Judge 偏差 | L2 | AI咨询, RAG评估, 幻觉治理, LLM-as-a-Judge | 待作答 | [2026-12-25-rag-eval-faithfulness-and-llm-judge.md](daily/2026-12-25-rag-eval-faithfulness-and-llm-judge.md) |
 
 ## 目录结构
 
