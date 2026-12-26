@@ -61,3 +61,23 @@
   - https://www.anthropic.com/news/contextual-retrieval
   - https://www.anthropic.com/research/demystifying-evals-for-ai-agents
 - **用户作答/反馈**：待作答
+
+---
+
+## Day 4 — 2026-12-26
+- **主题**：LLM 推理系统与单位经济学——为什么「买卡自建开源模型」并不总比调 API 便宜？
+- **难度等级**：L2（进阶概念与原理建构）
+- **核心概念**：
+  - Prefill（Compute-bound / TTFT）与 Decode（Memory-bandwidth-bound / TPOT）两阶段物理瓶颈及 Roofline 算术强度拐点（H100 SXM ~295 FLOPs/byte）
+  - KV Cache 显存估算公式（70B GQA 320 KiB/token）与碎片浪费（60%–80% → <4%）
+  - 跨学科联想：操作系统虚拟内存分页（PagedAttention）与电力系统峰谷备用容量（「空转税」）
+  - PD 分离与 Goodput 指标（DistServe：同 SLO 约束下最高 7.4× 请求容量或 12.6× 更紧 SLO）
+  - 自建私有化部署 vs. 商业 API 的盈亏平衡估算（有效单价 = 固定总成本 / 实际有效 Token 量）
+- **参考来源**：
+  - https://arxiv.org/abs/2309.06180
+  - https://arxiv.org/abs/2401.09670
+  - https://arxiv.org/abs/2211.05102
+  - https://blog.vllm.ai/2023/06/20/vllm.html
+  - https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/
+  - https://www.nvidia.com/en-us/data-center/h100/
+- **用户作答/反馈**：待作答
